@@ -2,6 +2,7 @@
 Version: 2.1.3
 Date: ????
   Changes:
+    - Fixed HD textures are not being loaded
     - Code optimization
 ---------------------------------------------------------------------------------------------------
 Version: 2.1.2
